@@ -1,6 +1,6 @@
 {
   "name": "@ruan-diego/mini-design-system",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Tokens e componentes React do Mini E-commerce",
   "type": "module",
   "main": "./dist/index.js",
