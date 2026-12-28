@@ -1,5 +1,11 @@
 # @ruan-diego/mini-design-system
 
+## 0.3.0
+
+### Minor Changes
+
+- Etiquetas (`.pill`) e cabeçalhos de tabela (`.tbl th`) sem maiúsculas nem fonte mono, em 13px, mais fáceis de ler. O fundo do modal e do `.overlay` fica só escurecido, sem desfoque.
+
 ## 0.2.1
 
 ### Patch Changes
